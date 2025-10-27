@@ -1,9 +1,0 @@
-{
-    "editor.mouseWheelZoom": true,
-    "editor.fontSize": 13,
-    "editor.fastScrollSensitivity": 5,
-    "editor.folding": true,
-    "editor.foldingImportsByDefault": false,
-    "editor.wordWrap": "on",
-    "diffEditor.renderGutterMenu": true
-}
